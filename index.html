@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mulberry | Dress Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="logo">Mulberry</a>
+<input id="search" type="search" placeholder="search dresses" aria-label="Search dresses">
+<nav class="actions">
+    <button id="themeBtn" class="icon-btn" aria-label="Switch theme">🌙</button>
+    <button id="wishBtn" class="icon-btn" aria-label="open wishlist">♡ <span id="wishcount">0</span> </button>
+    <button id="cartBtn" class="icon-btn" aria-label="open cart">🛍 <span id="cartcount">0</span></button>
+</nav>   
+  </header>
+
+  <section class="hero">
+      <h1>Discover Your Perfect Dress</h1>
+      <p>Explore our exclusive collection of dresses for every occasion.</p>
+      <a href="#shop" class="btn">Shop Now</a>
+    </section>
+<main id="shop">
+    <div class="filters" id="filters">
+        <button class="chip active" data-cat="all">All</button>
+        <button class="chip"  data-cat="party">Party</button>
+        <button class="chip"  data-cat="casual">Casual</button>
+        <button class="chip"  data-cat="ethnic">Ethnic </button>
+    </div>
+    <div class="grid" id="grid"></div>
+</main>
+
+    <footer class="footer">© 2026 Mulberry</footer>
+
+    <div id="overlay" class="overlay"></div>
+    <aside id="drawer" class="drawer" aria-label="Cart and Wishlist">
+        <div class=""drawer-head">
+            <h2 id="drawerTitle">Your cart</h2>
+            <button id=""closeBtn" class=""icon-btn" aria-label="close">✕</button>
+
+        </div>
+        <div id="drawerBody" class="drawer-body"></div>
+        <div id="drawerFoot" class="drawer-foot">
+            <div class="total"><span>Total</span><strong id="total">0</strong></div>
+             <form id="checkout" novalidate>
+                <input id="name" placeholder="Full name">
+                <input id="phone" placeholder="Phone (10 digits)" inputmode="numeric">
+                <textarea id="address" rows="2" placeholder=" DeliveryAddress"></textarea>
+                <p id="formError" class="error" role="alert"></p>
+                <button class="btn" type="submit">Place order</button>
+            </form>
+        </div>
+    </aside>
+
+      <div id="toast" class="toast" role="status"></div>
+   
+      <script src="product.js"></script>
+        <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+:root {
+    --bg: #faf7fb;
+    --surface: white;
+    --text:  #2a1b2e;
+    --muted: #6e6076;
+    --accent: #8e2c5a;
+    --border:  #e6dcea;
+    
+}
+
+[data-theme="dark"] {
+    --bg: #17101a;
+    --surface: #221829;
+    --text:  #f3eaf6;
+    --muted: #a899b0;
+    --accent: #e07aa9;
+    --border:  #392b42;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body  {
+    font-family: "DM Sans", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height:1.5;  
+}
+
+h1,h2,h3,.logo {
+    font-family: "Cormorant Garamond", serif;
+}
+
+button{
+    cursor:pointer;
+    font: inherit;
+}
+
+
+img {
+    width: 100%;
+    display: block;
+}
+
+/* 2. Header */
+
+.topbar {
+       display: flex;
+       align-items: center;
+       gap:16px;
+       padding: 12px 5%;
+       background: var(--surface);
+       border-bottom: 1px solid var(--border);
+       position: sticky;
+       top: 0;
+       z-index: 10;
+}
+
+.logo{
+    font-size:30px;
+    font-weight: bold;
+    color: var(--accent);
+    text-decoration: none;
+}
+
+#search {
+    padding:30px 20px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background: var(--bg);
+    color: var(--text);
+    margin-left: auto;
+    width: 300px;   
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+
+.icon-btn {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background:transparent;
+    color: var(--text);
+}
+
+.icon-btn:hover {
+    border-color: var(--accent);
+}
+
+/* 3.hero section*/
+    .hero {
+        text-align: center;
+        padding: 90px 20px;
+        color: white;
+        background: linear-gradient(135deg,#4a1d3d,#8e2c5a);
+
+    }
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 60px);
+    max-width: 650px;
+    margin:auto;
+    line-height:1.1;    
+}
+
+.hero p {
+    margin: 18px 0 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 25px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight:bold;
+}
+
+.hero .btn{
+    background:white;
+    color:#4a1d3d;
+}
+
+.btn .small {
+    padding: 7px 14px;
+    font-size:13px;
+}
